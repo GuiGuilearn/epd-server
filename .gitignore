@@ -1,0 +1,13 @@
+# PyCharm 编译器缓存
+.idea/
+
+# Python 虚拟环境隔离目录
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# 项目运行生成的垃圾文件和本地测试图（不纳入版本管理）
+*.bmp
+*.bin
+test.jpg
